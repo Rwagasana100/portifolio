@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home Page</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <h1 class="logo">RWAGASANA ELISA</h1>
+    <nav>
+      <ul>
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#prices">Prices</a></li>
+        <li><a href="#contact">Contact us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Hello, I am <span class="typing"></span></h2>
+    <button class="resume-btn">Download Resume</button>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats">
+    <div class="stat">
+      <span class="counter" data-target="120">0</span>
+      <p>Projects</p>
+    </div>
+    <div class="stat">
+      <span class="counter" data-target="80">0</span>
+      <p>Happy Clients</p>
+    </div>
+    <div class="stat">
+      <span class="counter" data-target="5">0</span>
+      <p>Years Experience</p>
+    </div>
+  </section>
+  <section id="about">
+     <p class="about-me">About Me</p>
+  
+  <div class="container">
+    <img class="my-pic" src="./Images/WhatsApp Image 2025-07-16 at 16.36.10_1981ec14.jpg" alt="Profile Picture">
+
+    <div class="content">
+      <p class="title">Full Stack Developer</p>
+      <p class="readme">
+        I am a passionate Full Stack Developer skilled in 
+        front-end and back-end technologies. 
+        I enjoy building user-friendly interfaces while 
+        ensuring scalable, secure, and maintainable systems.
+      </p>
+
+      <button class="continue" onclick="toggleMore()">Learn More</button>
+
+      <div class="more-info" id="moreInfo">
+        <p>
+          &#x2713; Experienced in building responsive web apps<br>
+          &#x2713; Knowledge of SQL & NoSQL databases<br>
+          &#x2713; Familiar with cloud deployment (Heroku, Netlify, Docker)<br>
+          &#x2713; Open to collaboration and innovative projects!
+        </p>
+
+        <h3>Skills</h3>
+        <div class="skill">
+          <p>HTML</p>
+          <div class="bar"><div class="progress" style="width: 95%"></div></div>
+        </div>
+        <div class="skill">
+          <p>CSS</p>
+          <div class="bar"><div class="progress" style="width: 90%"></div></div>
+        </div>
+        <div class="skill">
+          <p>JavaScript</p>
+          <div class="bar"><div class="progress" style="width: 85%"></div></div>
+        </div>
+        <div class="skill">
+          <p>Python / Django</p>
+          <div class="bar"><div class="progress" style="width: 80%"></div></div>
+        </div>
+
+        <h3>Experience & Achievements</h3>
+        <div class="counters">
+          <div class="counter">
+            <p class="number" data-target="50">0</p>
+            <p>Projects Completed</p>
+          </div>
+          <div class="counter">
+            <p class="number" data-target="20">0</p>
+            <p>Clients Served</p>
+          </div>
+          <div class="counter">
+            <p class="number" data-target="3">0</p>
+            <p>Years Experience</p>
+          </div>
+        </div>
+
+        <a href="./Resume/RWAGASANA_Resume.pdf" class="resume-btn" target="_blank">Download Resume</a>
+      </div>
+    </div>
+  </div>
+  </section>
+  <section id="services">
+     <p class="top-title">Our Services</p>
+
+  <div>
+    <img class="background" 
+    src="./Images/luke-peters-B6JINerWMz0-unsplash.jpg" 
+    alt="Services Banner">
+  </div>
+
+  <div class="container-div">
+    <div class="service-card">
+      <p class="fields">Website Development</p>
+      <p class="indetail">
+        We develop websites and maintain them. 
+        Our focus is user-friendly interfaces and client satisfaction.</p>
+      <button class="next" onclick="showMore('Website Development')">More</button>
+    </div>
+
+    <div class="service-card">
+      <p class="fields">App Development</p>
+      <p class="indetail">We build mobile applications 
+        compatible with both iOS and Android, with responsive and smooth interfaces.</p>
+      <button class="next" onclick="showMore('App Development')">More</button>
+    </div>
+
+    <div class="service-card">
+      <p class="fields">Web Hosting</p>
+      <p class="indetail">We host your websites 
+        including databases, files, and codes, ensuring they are accessible online efficiently.</p>
+      <button class="next" onclick="showMore('Web Hosting')">More</button>
+    </div>
+
+    <div class="service-card">
+      <p class="fields">UI/UX Design</p>
+      <p class="indetail">We design modern, user-friendly interfaces and experiences to enhance your product’s usability.</p>
+      <button class="next" onclick="showMore('UI/UX Design')">More</button>
+    </div>
+
+    <div class="service-card">
+      <p class="fields">Backend Development</p>
+      <p class="indetail">We create robust server-side logic, database management, and APIs for seamless application functionality.</p>
+      <button class="next" onclick="showMore('Backend Development')">More</button>
+    </div>
+
+    <div class="service-card">
+      <p class="fields">Software Consulting</p>
+      <p class="indetail">We provide expert advice for software architecture, scalability, performance, and technology selection.</p>
+      <button class="next" onclick="showMore('Software Consulting')">More</button>
+    </div>
+  </div>
+  </section>
+  <section id="prices">
+      <div class="top-container">
+    <p class="our-prices">OUR PRICES</p>
+  </div>
+
+  <div class="containing">
+      <div class="card" id="basicCard">
+          <h2>BASICS</h2>
+          <h3>$200</h3>
+          <ul>
+            <li title="Responsive and clean layout">&#10004; Simple, clean website</li>
+            <li title="Static website pages">&#10004; 3 Pages</li>
+            <li title="Basic SEO">&#10004; SEO optimized</li>
+            <li title="Basic support">&#10004; 1 week support</li>
+            <li title="Hosting setup">&#10004; Hosting setup guidance</li>
+            <li title="Cross-browser compatible">&#10004; Browser compatibility</li>
+          </ul>
+          <button onclick="orderPlan('BASICS', 200)">Order now</button>
+      </div>
+
+      <div class="card" id="standardCard">
+          <h2>STANDARD</h2>
+          <h3>$500</h3>
+          <ul>
+            <li title="Responsive and clean layout">&#10004; 5 Pages</li>
+            <li title="Custom design">&#10004; Custom UI Design</li>
+            <li title="SEO enhanced">&#10004; SEO enhanced</li>
+            <li title="2 weeks support">&#10004; 2 Weeks Support</li>
+            <li title="Database integration">&#10004; Database integration</li>
+            <li title="Cross-browser compatible">&#10004; Browser compatibility</li>
+          </ul>
+          <button onclick="orderPlan('STANDARD', 500)">Order now</button>
+      </div>
+
+      <div class="card" id="advancedCard">
+          <h2>ADVANCED</h2>
+          <h3>$1000</h3>
+          <ul>
+            <li title="Custom and scalable">&#10004; Full Custom Website</li>
+            <li title="Dynamic content">&#10004; Dynamic Pages</li>
+            <li title="SEO Pro">&#10004; Full SEO Setup</li>
+            <li title="1 month support">&#10004; 1 Month Support</li>
+            <li title="Backend integration">&#10004; Backend integration</li>
+            <li title="Advanced security">&#10004; Security & Performance</li>
+          </ul>
+          <button onclick="orderPlan('ADVANCED', 1000)">Order now</button>
+      </div>
+  </div>
+  </section>
+<section id="contact">
+    <div class="intro-section">
+    <h1 class="heading">Contact Us</h1>
+    <p class="intro">
+      We’d love to hear from you! Whether you have a question, need support,
+      or want to start a project, feel free to reach out. Our team is ready to
+      assist and will get back to you as soon as possible.
+    </p>
+  </div>  
+
+  <div class="overall">
+    <div class="contact-info">
+      <div class="info-card">
+        <img class="icon" src="./Figma-photos/homeicon.svg" alt="Address">
+        <div>
+          <p class="content-title">Address</p>
+          <p>Kigali</p>
+          <p>Nyarugenge</p>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <img class="icon" src="./Figma-photos/phone.svg" alt="Phone">
+        <div>
+          <p class="content-title">Phone</p>
+          <p>+250781424048</p>
+          <p>+250725050357</p>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <img class="icon" src="./Figma-photos/email.svg" alt="Email">
+        <div>
+          <p class="content-title">Email</p>
+          <p>rwagasanaelisa10@gmail.com</p>
+          <p>binpaulelisa@gmail.com</p>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <img class="icon" src="./Figma-photos/twitter.svg" alt="Twitter">
+        <div>
+          <p class="content-title">Twitter</p>
+          <a href="https://twitter.com/committedtowin" target="_blank">@committedtowin</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="div-form">
+      <h2>Send Your Message</h2>
+      <form id="contactForm">
+        <div>
+          <label for="name">Full Name</label>
+          <input class="inputing" type="text" id="name" name="name" placeholder="Your Name" required>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input class="inputing" type="email" id="email" name="email" placeholder="Your Email" required>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea class="text-box" id="message" name="message" placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit" class="sub-butn">Submit</button>
+      </form>
+    </div>
+  </div>
+
+</section>
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 MyPortfolio. All Rights Reserved.</p>
+  </footer>
+ <footer>
+  <script src="index.js"></script>
+</body>
+</html>
